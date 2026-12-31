@@ -1,0 +1,280 @@
+{
+  "volume": 0.8,
+  "events": {
+    "countdown": "countdown-done",
+    "alarm": "bell-ring",
+    "focusDone": "focus-down",
+    "breakDone": "break-up"
+  },
+  "sounds": [
+    {
+      "id": "bell-ring",
+      "label": "小铃（默认闹钟）",
+      "tones": [
+        {
+          "f": 1040,
+          "at": 0,
+          "d": 0.18,
+          "g": 0.28,
+          "wave": "sine"
+        },
+        {
+          "f": 1318,
+          "at": 0.2,
+          "d": 0.18,
+          "g": 0.28,
+          "wave": "sine"
+        },
+        {
+          "f": 1040,
+          "at": 0.4,
+          "d": 0.3,
+          "g": 0.28,
+          "wave": "sine"
+        }
+      ]
+    },
+    {
+      "id": "countdown-done",
+      "label": "倒计时三声（默认倒计时）",
+      "tones": [
+        {
+          "f": 880,
+          "at": 0,
+          "d": 0.22,
+          "g": 0.25,
+          "wave": "sine"
+        },
+        {
+          "f": 880,
+          "at": 0.3,
+          "d": 0.22,
+          "g": 0.25,
+          "wave": "sine"
+        },
+        {
+          "f": 1175,
+          "at": 0.6,
+          "d": 0.42,
+          "g": 0.28,
+          "wave": "sine"
+        }
+      ]
+    },
+    {
+      "id": "focus-down",
+      "label": "专注结束（下行）",
+      "tones": [
+        {
+          "f": 784,
+          "at": 0,
+          "d": 0.25,
+          "g": 0.22,
+          "wave": "sine"
+        },
+        {
+          "f": 587,
+          "at": 0.32,
+          "d": 0.45,
+          "g": 0.24,
+          "wave": "sine"
+        }
+      ]
+    },
+    {
+      "id": "break-up",
+      "label": "休息结束（上行）",
+      "tones": [
+        {
+          "f": 587,
+          "at": 0,
+          "d": 0.25,
+          "g": 0.22,
+          "wave": "sine"
+        },
+        {
+          "f": 880,
+          "at": 0.3,
+          "d": 0.45,
+          "g": 0.24,
+          "wave": "sine"
+        }
+      ]
+    },
+    {
+      "id": "beep",
+      "label": "短促提示音",
+      "tones": [
+        {
+          "f": 880,
+          "at": 0,
+          "d": 0.18,
+          "g": 0.25,
+          "wave": "sine"
+        }
+      ]
+    },
+    {
+      "id": "melody-rise",
+      "label": "上行五音",
+      "tones": [
+        {
+          "f": 523,
+          "at": 0,
+          "d": 0.18,
+          "g": 0.22,
+          "wave": "triangle"
+        },
+        {
+          "f": 659,
+          "at": 0.15,
+          "d": 0.18,
+          "g": 0.22,
+          "wave": "triangle"
+        },
+        {
+          "f": 784,
+          "at": 0.3,
+          "d": 0.18,
+          "g": 0.22,
+          "wave": "triangle"
+        },
+        {
+          "f": 1047,
+          "at": 0.45,
+          "d": 0.45,
+          "g": 0.24,
+          "wave": "triangle"
+        }
+      ]
+    },
+    {
+      "id": "doorbell",
+      "label": "叮咚门铃",
+      "tones": [
+        {
+          "f": 659,
+          "at": 0,
+          "d": 0.3,
+          "g": 0.25,
+          "wave": "sine"
+        },
+        {
+          "f": 523,
+          "at": 0.35,
+          "d": 0.6,
+          "g": 0.25,
+          "wave": "sine"
+        }
+      ]
+    },
+    {
+      "id": "urgent-alarm",
+      "label": "急促警报",
+      "tones": [
+        {
+          "f": 1568,
+          "at": 0,
+          "d": 0.12,
+          "g": 0.22,
+          "wave": "triangle"
+        },
+        {
+          "f": 1175,
+          "at": 0.16,
+          "d": 0.12,
+          "g": 0.22,
+          "wave": "triangle"
+        },
+        {
+          "f": 1568,
+          "at": 0.32,
+          "d": 0.12,
+          "g": 0.22,
+          "wave": "triangle"
+        },
+        {
+          "f": 1175,
+          "at": 0.48,
+          "d": 0.2,
+          "g": 0.24,
+          "wave": "triangle"
+        }
+      ]
+    },
+    {
+      "id": "soft-chime",
+      "label": "柔和风铃",
+      "tones": [
+        {
+          "f": 880,
+          "at": 0,
+          "d": 0.8,
+          "g": 0.18,
+          "wave": "sine"
+        },
+        {
+          "f": 1320,
+          "at": 0.12,
+          "d": 0.6,
+          "g": 0.12,
+          "wave": "sine"
+        },
+        {
+          "f": 1760,
+          "at": 0.24,
+          "d": 0.5,
+          "g": 0.08,
+          "wave": "sine"
+        }
+      ]
+    },
+    {
+      "id": "digital-three",
+      "label": "电子三连",
+      "tones": [
+        {
+          "f": 1000,
+          "at": 0,
+          "d": 0.1,
+          "g": 0.22,
+          "wave": "square"
+        },
+        {
+          "f": 1000,
+          "at": 0.18,
+          "d": 0.1,
+          "g": 0.22,
+          "wave": "square"
+        },
+        {
+          "f": 1400,
+          "at": 0.36,
+          "d": 0.25,
+          "g": 0.2,
+          "wave": "square"
+        }
+      ]
+    },
+    {
+      "id": "woodblock",
+      "label": "木鱼两声",
+      "tones": [
+        {
+          "f": 420,
+          "at": 0,
+          "d": 0.08,
+          "g": 0.35,
+          "wave": "triangle"
+        },
+        {
+          "f": 320,
+          "at": 0.14,
+          "d": 0.12,
+          "g": 0.25,
+          "wave": "triangle"
+        }
+      ]
+    }
+  ]
+}

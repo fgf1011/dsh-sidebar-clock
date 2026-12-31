@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Little clock",
+    "description": "A countdown, pomodoro and alarm clock for the right sidebar. Alarms have a manage view (enable several at once, per-alarm message session id), repeats support daily/weekly/weekdays/multi-day monthly, and sound settings live in a decoupled config (sounds.json + a sound card in the panel) with separate countdown and alarm ringtones, several built-in sounds, and custom synthesized or URL ringtones via HTTP / clock tool / script APIs. State lives in memory and resets when DSH restarts."
+  }
+}

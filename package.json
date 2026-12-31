@@ -1,0 +1,58 @@
+{
+  "name": "dsh-sidebar-clock",
+  "version": "1.6.1",
+  "type": "module",
+  "description": "Right-sidebar little clock: countdown, pomodoro, one-shot and recurring alarms (daily / weekly / weekdays / selected days each month on a calendar), repeat ringing, per-alarm message sessions, on-time custom agent messages, configurable sound settings with custom ringtones, and a `clock` agent tool.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "clock",
+    "timer",
+    "countdown",
+    "pomodoro",
+    "alarm",
+    "sidebar",
+    "web-ui",
+    "cordis"
+  ],
+  "author": "Lathyrus",
+  "homepage": "https://github.com/fgf1011/dsh-sidebar-clock#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fgf1011/dsh-sidebar-clock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fgf1011/dsh-sidebar-clock/issues"
+  },
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "sounds.js",
+    "sounds.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": { "dsh": "0.2.0 - 0.6.0" }
+}
