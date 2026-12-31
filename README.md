@@ -65,7 +65,7 @@ dsh plugin add dsh-sidebar-clock
 
 MIT License
 
-Copyright (c) 2026 Lathyrus
+Copyright (c) 2026 fgf1011
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
